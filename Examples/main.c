@@ -23,6 +23,7 @@ static Example* Examples[] =
 	&ComputeSampler_Example,
 	&CopyAndReadback_Example,
 	&CopyConsistency_Example,
+	&CopyTextureBuffer_Example,
 	&Texture2DArray_Example,
 	&TriangleMSAA_Example,
 	&Cubemap_Example,

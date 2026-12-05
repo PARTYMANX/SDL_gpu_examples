@@ -39,6 +39,7 @@ add_executable(SDL_gpu_examples
     Examples/ComputeSpriteBatch.c
     Examples/CopyAndReadback.c
     Examples/CopyConsistency.c
+    Examples/CopyTextureBuffer.c
     Examples/Texture2DArray.c
     Examples/TriangleMSAA.c
     Examples/Cubemap.c
